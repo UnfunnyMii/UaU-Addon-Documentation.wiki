@@ -68,3 +68,8 @@ mod_group_id=com.yournamehere.exampleuauaddon.core.ExampleUaUAddon
 mod_authors=YourNameHere
 mod_description=Awesome UaU addon!
 ```
+# Custom entity
+TODO: How to make a custom executable
+
+# Custom tape
+WIP
