@@ -24,6 +24,9 @@ dependencies {
 
     implementation fg.deobf("curse.maven:pehkui-319596:5393101")
 
+    // Remove this if you aren't gonna need UaU's creative tabs and you're making your own
+    implementation fg.deobf("com.teamabnormals:blueprint:1.20.1-7.1.4")
+
 
     // These are optional but recommended!
 
