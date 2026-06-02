@@ -42,3 +42,26 @@ dependencies {
     }
 }
 ```
+`gradle.properties` template! Edit it to your liking :)
+```
+org.gradle.jvmargs=-Xmx3G
+org.gradle.daemon=false
+
+minecraft_version=1.20.1
+minecraft_version_range=[1.20.1,1.21)
+
+forge_version=47.1.3
+forge_version_range=[47,)
+loader_version_range=[47,)
+
+mapping_channel=official
+mapping_version=1.20.1
+
+mod_id=example_uau_addon
+mod_name=Example UaU addon
+mod_license=MIT
+mod_version=1.0
+mod_group_id=com.yournamehere.exampleuauaddon.core.ExampleUaUAddon
+mod_authors=YourNameHere
+mod_description=Awesome UaU addon!
+```
