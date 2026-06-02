@@ -1,12 +1,14 @@
+Once you made your project, go into `build.gradle` and edit these:
+
 ```
 repositories {
-    maven {
-            url = "https://maven.teamabnormals.com"
-    }
+
+    // For Pehkui
     maven {
         url = "https://www.cursemaven.com"
     }
-
+    
+    // For UaU since cursemaven doesn't work :sob:, will be updated when UaU is on Modrinth
     flatDir {
         dirs "libs"
     }
